@@ -1,4 +1,4 @@
-# Student Record Management System
+# Student Record Management System - Python Console Application
 
 A Python console-based application to manage student records using CSV file handling.
 
